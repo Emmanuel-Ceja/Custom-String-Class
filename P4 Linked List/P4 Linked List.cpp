@@ -1,12 +1,3 @@
-////
-// Name: Emmanuel Ceja
-// Section: CS132
-// Program Name: P4 Linked List
-//
-// Description: This program uses MYString to insert words into a linked list
-// and doing various tasks and function to test how capable the linked list is.
-// it reads from input files to add words and outputs into a txt file.
-////
 #include <iostream>
 #include <fstream>
 #include "ECString.h"
