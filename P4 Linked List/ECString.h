@@ -1,12 +1,3 @@
-
-////
-// Name: Emmanuel Ceja
-// Section: CS132
-// Class Name: ECString
-//
-// Description: The class makes a pointer to a char array and has
-// multiple functions that get the length, capacity. Also contains overloaded operators 
-// to make addition, comparing, outputting, and reading easier and more seamless.
 #ifndef ECSTRING_H
 #define ECSTRING_H
 #include <istream>
