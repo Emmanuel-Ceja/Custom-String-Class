@@ -1,12 +1,3 @@
-
-////
-// Name: Emmanuel Ceja
-// Section: CS132
-// Class Name: ECString
-//
-// Description: These classes use pointers to a Node class alongside
-//dynamic memory to create a double linked list with functions
-//to insert, remove, and check other things about the class.
 #ifndef LIST_H
 #define LIST_H
 #include <istream>
